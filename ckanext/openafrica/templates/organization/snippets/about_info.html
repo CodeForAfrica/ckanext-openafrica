@@ -1,0 +1,9 @@
+{#
+  Side panel for the organization About page: CKAN's info snippet without the
+  title, summary and "read more" link, which only repeat the page's main
+  content (and "read more" links to this same page). Logo and counts stay.
+#}
+{% extends 'organization/snippets/info.html' %}
+
+{% block heading %}{% endblock %}
+{% block description %}{% endblock %}
